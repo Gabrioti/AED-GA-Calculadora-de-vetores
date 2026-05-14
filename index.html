@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Vetores</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+</head>
+<body>
+    <div class="main-container">
+        <div class="controles">
+            <h1>Calculadora de Vetores</h1>
+            <p>Bem-vindo! Escolha a operação desejada e insira os valores nos campos fornecidos.</p>
+            
+            <select id="operacao">
+                <option value="somarVetores">Somar Vetores (A + B)</option>
+                <option value="multiplicarEscalar">Multiplicação por Escalar (A * Escalar)</option>
+                <option value="produtoEscalar">Produto Escalar (A · B)</option>
+                <option value="produtoVetorial">Produto Vetorial (A x B)</option>
+                <option value="produtoMisto">Produto Misto [A, B, C]</option>
+            </select>
+            
+            <div id="blocoVetorA" class="bloco">
+                <h3>Vetor A</h3>
+                <div class="inputs-coordenadas">
+                    <label>X: <input type="number" id="VetorA_x" value="2"></label>
+                    <label>Y: <input type="number" id="VetorA_y" value="0"></label>
+                    <label>Z: <input type="number" id="VetorA_z" value="0"></label>
+                </div>
+            </div>
+            
+            <div id="blocoVetorB" class="bloco">
+                <h3>Vetor B</h3>
+                <div class="inputs-coordenadas">
+                    <label>X: <input type="number" id="VetorB_x" value="0"></label>
+                    <label>Y: <input type="number" id="VetorB_y" value="2"></label>
+                    <label>Z: <input type="number" id="VetorB_z" value="0"></label>
+                </div>
+            </div>
+
+            <div id="blocoVetorC" class="bloco" style="display: none;">
+                <h3>Vetor C</h3>
+                <div class="inputs-coordenadas">
+                    <label>X: <input type="number" id="VetorC_x" value="0"></label>
+                    <label>Y: <input type="number" id="VetorC_y" value="0"></label>
+                    <label>Z: <input type="number" id="VetorC_z" value="2"></label>
+                </div>
+            </div>
+
+            <div id="blocoEscalar" class="bloco" style="display: none;">
+                <h3>Valor do Escalar</h3>
+                <div class="inputs-coordenadas">
+                    <label>Escalar: <input type="number" id="valor_escalar" value="2"></label>
+                </div>
+            </div>
+
+            <button id="btnCalcular">Calcular</button>
+            
+            <div class="caixa-resultado">
+                <h3>Resultado Numérico:</h3>
+                <p id="resultado">Aguardando cálculo...</p>
+            </div>
+        </div>
+
+        <div id="grafico"></div>
+    </div>
+
+    <script src="Lógica.js"></script>
+</body>
+</html>

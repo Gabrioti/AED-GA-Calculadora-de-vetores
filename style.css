@@ -1,0 +1,122 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #eef2f5;
+    color: #333;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.main-container {
+    display: flex;
+    gap: 30px;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    max-width: 1200px;
+    width: 100%;
+}
+
+.controles {
+    flex: 1;
+    max-width: 450px;
+}
+
+h1 {
+    font-size: 24px;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+p {
+    margin-bottom: 20px;
+    color: #7f8c8d;
+}
+
+h3 {
+    color: #2c3e50;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    border: 2px solid #ccc;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #fff;
+}
+
+.bloco {
+    background-color: #fcfcfc;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    border: 2px solid #eee;
+}
+
+.inputs-coordenadas {
+    display: flex;
+    gap: 15px;
+}
+
+.inputs-coordenadas label {
+    display: flex;
+    flex-direction: column;
+    font-weight: bold;
+    color: #555;
+}
+
+input[type="number"] {
+    padding: 10px;
+    width: 70px;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    margin-top: 8px;
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 18px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+.caixa-resultado {
+    margin-top: 25px;
+    padding: 20px;
+    background-color: #d1f2eb;
+    border-left: 6px solid #1abc9c;
+    border-radius: 10px;
+}
+
+#resultado {
+    font-size: 20px;
+    font-weight: bold;
+    color: #16a085;
+    margin: 0;
+}
+
+#grafico {
+    flex: 1.5;
+    background-color: #fafafa;
+    border-radius: 15px;
+    min-height: 500px;
+}
